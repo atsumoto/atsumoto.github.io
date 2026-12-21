@@ -10,7 +10,7 @@ redirect_from:
 
 I am Atsumoto Ohashi, a Postdoctoral Researcher at Kyutai, specializing in spoken dialogue systems. My current research focuses on developing full-duplex spoken language models for natural, real-time conversational experiences. During my Ph.D. at Nagoya University (2026), I explored the optimization of task-oriented dialogue systems using NLP and reinforcement learning (RL) techniques.
 
-My CV can be found [here (PDF)](CV-atsumoto-20260412.pdf).
+My CV can be found [here (PDF)](CV-atsumoto-20261221.pdf).
 
 Work Experience
 ======
@@ -111,6 +111,13 @@ Honors and Awards
 
 Invited Talks
 ======
+- Full-duplex Spoken Dialogue Models and the Optimization of Their Interactivity <br>
+SpaceXAI, 2026
+
+- 全二重音声対話モデルとその対話性の最適化 <br>
+第161回 情報処理学会 音声言語情報処理研究会 (SLP), 2026 <br>
+[[Link](https://www.ipsj.or.jp/kenkyukai/event/slp161.html)]
+
 - Minimum Bayes-Risk Decodingにおける性能変動の理解に向けて <br>
 第59回 NLPコロキウム, 2024 <br>
 [[Link](https://nlp-colloquium-jp.github.io/schedule/2024-06-05-atsumoto-ohashi/)] [[Slide](https://speakerdeck.com/atsumoto/minimum-bayes-risk-decoding-niokeruxing-neng-bian-dong-noli-jie-nixiang-kete-2024nian-6yue-5ri-di-59hui-nlpkorokiumu)]
